@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-binomial-counting",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Binomial expansion and counting for the Thanawiya binomial theorem, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
